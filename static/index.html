@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income check</title>
+<meta name="theme-color" content="#d9d2bd">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="paper">
+  <header><small data-t="form_no"></small><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <h1 data-t="head"></h1>
+  <form id="form">
+    <label class="box half"><span>1. <i data-t="age"></i></span><input type="number" name="age" min="17" max="90" value="42" inputmode="numeric"></label>
+    <label class="box half"><span>2. <i data-t="hours"></i></span><input type="number" name="hours" min="5" max="80" value="45" inputmode="numeric"></label>
+    <label class="box"><span>3. <i data-t="education"></i></span><select name="education"></select></label>
+    <label class="box"><span>4. <i data-t="job"></i></span><select name="job"></select></label>
+    <label class="box half"><span>5. <i data-t="employer"></i></span><select name="employer"></select></label>
+    <label class="box half"><span>6. <i data-t="family"></i></span><select name="family"></select></label>
+    <label class="box"><span>7. <i data-t="gains"></i></span><select name="gains"></select></label>
+  </form>
+  <section class="office" aria-live="polite">
+    <span data-t="office"></span>
+    <div id="stamp"><b id="verdict"></b><small id="chance"></small></div>
+    <p id="today" data-t="today"></p>
+  </section>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2>
+  <div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>
